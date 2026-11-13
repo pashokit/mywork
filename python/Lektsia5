@@ -5,4 +5,5 @@ x1,y1 = map(float, input ("Ввдеите координаты первой то
 
 x2,y2 = map(float, input ("Ввдеите координаты второй точки (x y): ").split())
 rastoyanie = math.sqrt((х1-х2)**2+(у1+у2)**2)
-print(rastoyanie)
+print("расстояние между точками:  {dictance: 2f}")
+
