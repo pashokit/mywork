@@ -1,0 +1,10 @@
+#раунд2
+import math
+
+x1 = float(input("Введите х1: "))
+y1 = float(input("Введите у1: "))
+
+x2 = float(input("Введите х2: "))
+y2 = float(input("Введите у2: "))
+rastoyanie = math.sqrt((х1-х2)**2+(у1+у2)**2)
+print(rastoyanie)
