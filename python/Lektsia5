@@ -1,7 +1,9 @@
 #раунд2
 import math
+def calculate_distance (x1,y1,x2,y2)    
+    return math.sqrt((х1-х2)**2+(у1+у2)**2)
 
 x1,y1 = map(float, input ("Ввдеите координаты первой точки (x y): ").split())
 x2,y2 = map(float, input ("Ввдеите координаты второй точки (x y): ").split())
-distance = math.sqrt((х1-х2)**2+(у1+у2)**2)
+distance = calculate_distance (x1,y1,x2,y2)
 print(f"расстояние между точками:  {distance:.2f}")
